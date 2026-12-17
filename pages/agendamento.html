@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento - Salão de Beleza</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agende seu Horário</h1>
+        <p>Escolha o serviço e o horário desejado.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Novo Agendamento</h2>
+
+            <form id="form-agendamento">
+
+                <label for="servico">Escolha o serviço:</label>
+                <select id="servico" required>
+                    <option value="">Selecione um serviço</option>
+                </select>
+
+                <label for="data">Escolha a data:</label>
+                <input type="date" id="data" required>
+
+                <label for="horario">Escolha o horário:</label>
+                <select id="horario" required>
+                    <option value="">Selecione um horário</option>
+                </select>
+
+                <button type="submit">Confirmar Agendamento</button>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Biblioteca oficial do Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Conexão com o banco de dados -->
+    <script src="../js/supabase.js"></script>
+
+    <!-- Lógica dos agendamentos -->
+    <script src="../js/agendamento.js"></script>
+
+</body>
+</html>

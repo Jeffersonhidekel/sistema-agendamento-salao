@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Área do Cliente | Salão de Beleza</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Salão de Beleza</h1>
+
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="cliente.html">Minha Conta</a>
+            <a href="agendamento.html">Agendar Horário</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio">
+
+            <h2>Bem-vindo(a) à sua área de cliente!</h2>
+
+            <p id="nomeCliente">
+                Estamos preparando sua área pessoal.
+            </p>
+
+            <div class="campo">
+                <h3>Meus Dados</h3>
+                <p>Aqui você poderá consultar seus dados cadastrais.</p>
+            </div>
+
+            <div class="campo">
+                <h3>Meus Agendamentos</h3>
+                <p>Aqui você poderá consultar seus horários marcados.</p>
+
+                <a href="agendamento.html" class="botao">
+                    Novo Agendamento
+                </a>
+            </div>
+
+            <button type="button" class="botao" id="btnSair">
+                Sair da Conta
+            </button>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Sistema de Agendamento de Salão de Beleza</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase.js"></script>
+    <script src="../js/cliente.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login do Cliente | Salão de Beleza</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Salão de Beleza</h1>
+
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="login_cliente.html">Entrar</a>
+            <a href="profissional.html">Profissional</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio">
+
+            <h2>Área do Cliente</h2>
+
+            <p>Entre com seus dados para acessar sua conta.</p>
+
+            <form id="formLogin">
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        placeholder="Digite sua senha"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="botao">
+                    Entrar
+                </button>
+
+            </form>
+
+            <p id="mensagemLogin"></p>
+
+            <p>
+                Ainda não possui uma conta?
+                <a href="cadastro.html">Cadastre-se</a>
+            </p>
+
+            <p>
+                <a href="../index.html">Voltar ao início</a>
+            </p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Sistema de Agendamento de Salão de Beleza</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>

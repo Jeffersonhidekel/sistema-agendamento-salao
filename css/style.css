@@ -1,0 +1,253 @@
+
+/* ========================================
+   SISTEMA DE AGENDAMENTO - SALÃO DE BELEZA
+   IDENTIDADE VISUAL OFICIAL
+======================================== */
+
+/* VARIÁVEIS DE CORES */
+:root {
+    --cinza: #f4f4f6;
+    --grafite: #18181b;
+    --rose: #f09ca2;
+    --branco: #ffffff;
+
+    --sombra: 0 4px 15px rgba(24, 24, 27, 0.08);
+    --transicao: all 0.3s ease;
+}
+
+/* RESET GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CONFIGURAÇÕES DO CORPO */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cinza);
+    color: var(--grafite);
+    line-height: 1.6;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+header {
+    width: 100%;
+    background-color: var(--grafite);
+    color: var(--branco);
+    padding: 22px 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    box-shadow: var(--sombra);
+}
+
+header h1 {
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--rose);
+}
+
+/* MENU DE NAVEGAÇÃO */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: var(--transicao);
+}
+
+nav a:hover {
+    color: var(--rose);
+}
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+======================================== */
+
+main {
+    min-height: 75vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 50px 20px;
+}
+
+.inicio {
+    width: 100%;
+    max-width: 850px;
+
+    background-color: var(--branco);
+    padding: 65px 35px;
+
+    text-align: center;
+    border-radius: 16px;
+
+    box-shadow: var(--sombra);
+}
+
+.inicio h2 {
+    color: var(--grafite);
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    color: #55555b;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.botao {
+    display: inline-block;
+
+    background-color: var(--rose);
+    color: var(--grafite);
+
+    padding: 14px 28px;
+    margin: 8px;
+
+    border-radius: 8px;
+    border: 2px solid var(--rose);
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: var(--transicao);
+}
+
+.botao:hover {
+    background-color: var(--grafite);
+    color: var(--branco);
+    border-color: var(--grafite);
+
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
+    width: 100%;
+    background-color: var(--grafite);
+    color: var(--branco);
+
+    text-align: center;
+    padding: 22px;
+
+    font-size: 14px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .inicio {
+        padding: 45px 20px;
+    }
+
+    .inicio h2 {
+        font-size: 29px;
+    }
+
+    .inicio p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .inicio h2 {
+        font-size: 25px;
+    }
+
+    .botao {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+}
+
+/* FORMULÁRIOS */
+
+form {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto 0;
+    text-align: left;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    font-weight: bold;
+    color: #18181b;
+    margin-bottom: 7px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5d5d9;
+    border-radius: 8px;
+    background-color: #f4f4f6;
+    color: #18181b;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus {
+    border-color: #f09ca2;
+    box-shadow: 0 0 0 3px rgba(240, 156, 162, 0.2);
+}
+
+form .botao {
+    width: 100%;
+    cursor: pointer;
+    font-size: 16px;
+}
