@@ -24,11 +24,10 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         const { data, error } = await supabaseClient.auth.getUser();
 
-        if (error || !data.user) {
-            nomeProfissional.textContent =
-                "Acesso não autorizado. Faça login novamente.";
-            return false;
-        }
+       if (error || !data.user) {
+    window.location.replace("login_profissional.html");
+    return false;
+}
 
         usuarioAtual = data.user;
 
@@ -41,11 +40,9 @@ document.addEventListener("DOMContentLoaded", async () => {
                 .maybeSingle();
 
         if (erroProfissional || !profissional) {
-            nomeProfissional.textContent =
-                "Nenhum profissional vinculado a esta conta.";
-
-            return false;
-        }
+    window.location.replace("login_profissional.html");
+    return false;
+}
 
         nomeProfissional.textContent =
             `Bem-vinda(o), ${profissional.nome}!`;

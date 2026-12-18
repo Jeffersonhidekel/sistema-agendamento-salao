@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login Profissional | Salão de Beleza</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Salão de Beleza</h1>
+
+        <nav>
+            <a href="../index.html">Início</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio">
+
+            <h2>Acesso Profissional</h2>
+
+            <p>Entre com suas credenciais para acessar a área administrativa.</p>
+
+            <div id="mensagemLogin"></div>
+
+            <form id="formLoginProfissional">
+
+                <div class="campo">
+                    <label for="emailProfissional">E-mail</label>
+                    <input
+                        type="email"
+                        id="emailProfissional"
+                        required
+                        autocomplete="username"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="senhaProfissional">Senha</label>
+                    <input
+                        type="password"
+                        id="senhaProfissional"
+                        required
+                        autocomplete="current-password"
+                    >
+                </div>
+
+                <button type="submit" class="botao">
+                    Entrar
+                </button>
+
+                <button
+    type="button"
+    id="btnEsqueciSenha"
+    class="botao">
+    Esqueci minha senha
+</button>
+
+<p id="mensagemRecuperacao"></p>
+
+                <a href="../index.html" class="botao">
+                    Voltar
+                </a>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Sistema de Agendamento de Salão de Beleza</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase.js"></script>
+    <script src="../js/login_profissional.js"></script>
+    <script src="../js/solicitar_recuperacao.js"></script>
+    
+</body>
+</html>

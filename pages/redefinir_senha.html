@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Redefinir Senha | Salão de Beleza</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Salão de Beleza</h1>
+
+        <nav>
+            <a href="../index.html">Início</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio">
+
+            <h2>Redefinir Senha</h2>
+
+            <p>Cadastre uma nova senha para acessar sua conta.</p>
+
+            <div id="mensagemSenha"></div>
+
+            <form id="formRedefinirSenha">
+
+                <div class="campo">
+                    <label for="novaSenha">Nova senha</label>
+
+                    <input
+                        type="password"
+                        id="novaSenha"
+                        placeholder="Digite sua nova senha"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="confirmarSenha">Confirmar nova senha</label>
+
+                    <input
+                        type="password"
+                        id="confirmarSenha"
+                        placeholder="Digite novamente sua senha"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="botao">
+                    Salvar Nova Senha
+                </button>
+
+            </form>
+
+            <p>
+                <a href="login_cliente.html">Login do Cliente</a>
+            </p>
+
+            <p>
+                <a href="login_profissional.html">Login Profissional</a>
+            </p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Sistema de Agendamento de Salão de Beleza</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase.js"></script>
+    <script src="../js/redefinir_senha.js"></script>
+
+</body>
+</html>
